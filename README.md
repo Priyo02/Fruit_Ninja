@@ -52,15 +52,25 @@ Players can switch between input modes and game styles, making the experience ac
 
 Fruit Frenzy Saga
 │
+
 ├── main.py # Game loop and scene management
+
 ├── ui_manager.py # Menu system and UI navigation
+
 ├── input_manager.py # Mouse and hand input handling
+
 ├── sensors.py # Webcam stream and hand tracker
+
 ├── game_engine.py # Game rules, scoring, and modes
+
 ├── game_objects.py # Fruits, bombs, blade, and VFX
+
 ├── physics.py # Collision detection logic
+
 ├── audio_manager.py # Music and sound effects
+
 ├── convert_audio.py # Audio conversion utility
+
 └── assets/ # Images, models, and audio files
 
 ---
@@ -97,9 +107,13 @@ python main.py
 
 ## Gameplay Flow
 │
+
 ├──Launch the game
+
 ├──Select a game mode
+
 ├──Choose input type (Mouse or Camera)
+
 ├──Slice fruits and avoid bombs
 
 ---
